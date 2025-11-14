@@ -10,7 +10,7 @@ import OfflineIndicator from "@/components/OfflineIndicator";
 import { useEffect } from "react";
 import HomePage from "./pages/HomePage";
 import DiseaseDetection from "./pages/DiseaseDetection";
-
+import StudentPlanner from "./pages/StudentPlanner";
 import Weather from "./pages/Weather";
 import MachineryMarketplace from "./pages/MachineryMarketplace";
 import GovernmentSchemes from "./pages/GovernmentSchemes";
@@ -49,7 +49,7 @@ const App = () => {
               <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/disease-detection" element={<DiseaseDetection />} />
-              
+              <Route path="/student-planner" element={<StudentPlanner />} />
               <Route path="/weather" element={<Weather />} />
               <Route path="/machinery" element={<MachineryMarketplace />} />
               <Route path="/schemes" element={<GovernmentSchemes />} />

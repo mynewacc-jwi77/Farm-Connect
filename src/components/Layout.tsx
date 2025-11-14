@@ -2,17 +2,18 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { 
-  Menu, 
-  Leaf, 
-  Home, 
-  Camera, 
-  BarChart3, 
-  Cloud, 
-  Tractor, 
+import {
+  Menu,
+  Leaf,
+  Home,
+  Camera,
+  BarChart3,
+  Cloud,
+  Tractor,
   FileText,
   User,
-  LogIn
+  LogIn,
+  BookOpen
 } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import LoginModal from "@/components/LoginModal";
@@ -21,7 +22,7 @@ import React from "react";
 const navItems = [
   { name: "Home", href: "/", icon: Home },
   { name: "Disease Detection", href: "/disease-detection", icon: Camera },
-  
+  { name: "Student Planner", href: "/student-planner", icon: BookOpen },
   { name: "Weather", href: "/weather", icon: Cloud },
   { name: "Machinery", href: "/machinery", icon: Tractor },
   { name: "Schemes", href: "/schemes", icon: FileText },
